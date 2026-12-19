@@ -1,6 +1,6 @@
 cask "fastwarden" do
-  version "0.2.0"
-  sha256 "c4768fc5cc68d8118adf16c43675a75096cb961ee7293067b92ea9960daf874b"
+  version "0.3.0"
+  sha256 "20988879e6d518301704c5a80c98a1d2648cbd877f5e676479beca123631b792"
 
   url "https://github.com/TimotheFCN/rbw-desktop/releases/download/#{version}/rbw-desktop-macos-universal.dmg"
   name "Fastwarden"
