@@ -5,23 +5,23 @@ class RbwNg < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/TimotheFCN/rbw-ng/releases/download/1.21.0/rbw-ng-1.21.0-aarch64-apple-darwin.tar.gz"
-      sha256 "8555e367c3654498a10bf9f3fb68e6f62fb8d64037d6ed399422bd93ca9d6cb3"
+      url "https://github.com/TimotheFCN/rbw-ng/releases/download/1.22.0/rbw-ng-1.22.0-aarch64-apple-darwin.tar.gz"
+      sha256 "2cbb90da9710a1c7d697719e1e8b6e081e315ecd979bfa3ffefb8ca8c1816e90"
     end
     on_intel do
-      url "https://github.com/TimotheFCN/rbw-ng/releases/download/1.21.0/rbw-ng-1.21.0-x86_64-apple-darwin.tar.gz"
-      sha256 "2af52d1f3ad79ba351a79028ca918658c77427c61928859a7076c8a2da610b8b"
+      url "https://github.com/TimotheFCN/rbw-ng/releases/download/1.22.0/rbw-ng-1.22.0-x86_64-apple-darwin.tar.gz"
+      sha256 "0c64c6f57e505676849ea9752d436cb770d94ea8a22e7c4a13154561c9a7686e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/TimotheFCN/rbw-ng/releases/download/1.21.0/rbw-ng-1.21.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "7bb5865eddaba1f66eb7e3d665cbdfea5dd0f013e2995b0cf4798b0f63899466"
+      url "https://github.com/TimotheFCN/rbw-ng/releases/download/1.22.0/rbw-ng-1.22.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "5d236481a89557002e76db46a2fc6f2a59bd9c27774a49b6a1ba09fd9b0c9164"
     end
     on_intel do
-      url "https://github.com/TimotheFCN/rbw-ng/releases/download/1.21.0/rbw-ng-1.21.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "8baf6f77fa37bca080e0ffa24fb347c10fc19c5a04b53281d1a9598b31551d18"
+      url "https://github.com/TimotheFCN/rbw-ng/releases/download/1.22.0/rbw-ng-1.22.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "583a12c77510eede72e41338ede82013086638bd7eaf7b4a7296b58b14584111"
     end
   end
 
@@ -32,6 +32,7 @@ class RbwNg < Formula
     bash_completion.install "completion/bash" => "rbw"
     zsh_completion.install "completion/zsh" => "_rbw"
     fish_completion.install "completion/fish" => "rbw.fish"
+    man1.install Dir["man/man1/*.1"]
   end
 
   def caveats
@@ -47,5 +48,6 @@ class RbwNg < Formula
 
   test do
     assert_match version.to_s, shell_output("#{bin}/rbw --version")
+    assert_path_exists man1/"rbw-agent.1"
   end
 end
