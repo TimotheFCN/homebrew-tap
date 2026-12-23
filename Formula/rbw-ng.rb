@@ -5,23 +5,23 @@ class RbwNg < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/TimotheFCN/rbw-ng/releases/download/1.23.0/rbw-ng-1.23.0-aarch64-apple-darwin.tar.gz"
-      sha256 "1b3af351da12893a1717460eb454a4c9d82bd72c1a5131c4dc819b8e5975139a"
+      url "https://github.com/TimotheFCN/rbw-ng/releases/download/1.24.0/rbw-ng-1.24.0-aarch64-apple-darwin.tar.gz"
+      sha256 "ddc31573b8a286249cb0ff3ca7637eb527e7bf26c30f7d7c6e4d5abaf7234519"
     end
     on_intel do
-      url "https://github.com/TimotheFCN/rbw-ng/releases/download/1.23.0/rbw-ng-1.23.0-x86_64-apple-darwin.tar.gz"
-      sha256 "08b2cccd7a6ec20a5d45c60a7dea0837614daec3cf2ddd6ecd8db82f1fcd5f12"
+      url "https://github.com/TimotheFCN/rbw-ng/releases/download/1.24.0/rbw-ng-1.24.0-x86_64-apple-darwin.tar.gz"
+      sha256 "82bf8c80a9ddae176aa1affcd70e1049dd110a20fa0f557611545239aac2b3bd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/TimotheFCN/rbw-ng/releases/download/1.23.0/rbw-ng-1.23.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "7ea76c5b7d937e80f5214b66dfc5f7d218f6117e28bfc32ca580d74c90b42a32"
+      url "https://github.com/TimotheFCN/rbw-ng/releases/download/1.24.0/rbw-ng-1.24.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "4b00cd447a08b8a928adbbee68264325072860b478d2126a9ed23f87858e32c8"
     end
     on_intel do
-      url "https://github.com/TimotheFCN/rbw-ng/releases/download/1.23.0/rbw-ng-1.23.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "d745e2615019d16f3c737dea973ec8cb39fbdf2d57103ce4c6fe9575b8a526a8"
+      url "https://github.com/TimotheFCN/rbw-ng/releases/download/1.24.0/rbw-ng-1.24.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "af2cb5c8616b9783643c97ec37a2936857cc10a880dea6ab3c5731962523a66b"
     end
   end
 
